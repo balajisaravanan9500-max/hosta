@@ -4,11 +4,11 @@
     {
       "name": "PHP: Listen for XDebug",
       "type": "php",
-      "request": "listen",
-      "port": 9003,
+     "request": "launch",
+    "port": 9003,
       "runtimeArgs": ["-dxdebug.mode=debug", "-dxdebug.start_with_request=yes"],
-      "pathMapping": {
-        "/var/www/html": "${workspaceFolder}/hospital/hospital"
+      "pathMappings": {
+        "/var/www/html": "${workspaceFolder}/hospital/hospital" 
       },
       "xdebugSettings": {
         "max_data": 65535,
@@ -28,7 +28,7 @@
         "${workspaceFolder}/hospital/hospital"
       ],
       "port": 9003,
-      "pathMapping": {
+      "pathMappings": {
         "/": "${workspaceFolder}/hospital/hospital/"
       }
     }
